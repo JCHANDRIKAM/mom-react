@@ -1,0 +1,111 @@
+.dashboard-page{
+  min-height:100vh;
+  background: linear-gradient(135deg,#eec6ff,#c7d2fe);
+  padding-bottom:40px;
+}
+
+.dashboard-navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+  background:linear-gradient(90deg,#c084fc,#f472b6);
+  color:white;
+  font-weight:600;
+}
+
+.dashboard-container{
+  padding:40px;
+}
+
+.stats-grid{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:20px;
+  margin-bottom:30px;
+}
+
+.stat-card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  text-align:center;
+  transition:all 0.2s ease;
+}
+
+.stat-card:hover{
+  transform:translateY(-3px);
+}
+
+.stat-card h3{
+  color:#6b7280;
+}
+
+.stat-card p{
+  font-size:28px;
+  font-weight:bold;
+  margin-top:10px;
+}
+
+.recent-meetings{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.meeting-card{
+  padding:15px 0;
+  border-bottom:1px solid #eee;
+}
+
+.meeting-card h4{
+  margin:0;
+  color:#374151;
+}
+
+.meeting-card p{
+  color:#6b7280;
+}
+
+.btn-upload{
+  padding:8px 16px;
+  border:none;
+  background:#6366f1;
+  color:white;
+  border-radius:6px;
+  margin-right:10px;
+  cursor:pointer;
+}
+
+.btn-upload:hover{
+  background:#4f46e5;
+}
+
+.btn-logout{
+  padding:8px 16px;
+  border:none;
+  background:#ef4444;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+}
+.chart-container{
+  background:white;
+  margin-top:30px;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+.meeting-card{
+  padding:15px;
+  border-bottom:1px solid #eee;
+  cursor:pointer;
+  transition:all 0.2s ease;
+}
+
+.meeting-card:hover{
+  background:#f8f5ff;
+  transform:translateY(-2px);
+}
